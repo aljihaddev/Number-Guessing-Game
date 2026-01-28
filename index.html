@@ -51,25 +51,92 @@
         <div id="scrnTwo"
             class="bg-white w-200 p-20 rounded-tr-[100px] rounded-bl-[100px] rounded-tl-2xl rounded-br-2xl border border-[#D9D9D9] mx-auto mt-25 hidden">
 
-            <h1 id="scrnTwoHead" class="text-center font-pop font-bold text-[32px] text-black leading-18">Player - 1 :</h1>
+            <h1 id="scrnTwoHead" class="text-center font-pop font-bold text-[32px] text-black leading-18">Player - 1 :
+            </h1>
 
             <div class="pt-5">
-                <input type="text" placeholder="What is your name?" id="scrnTwoInput"
+                <input type="text" placeholder="Give a number" id="scrnTwoInput"
                     class="outline-none border border-[#D9D9D9] py-6 px-10 rounded-full w-full placeholder:font-pop placeholder:font-bold placeholder:text-[#cecece] placeholder:text-[18px] font-pop font-bold text-black text-[18px]">
             </div>
 
             <div class="pt-10 flex justify-center">
                 <button id="scrnTwoBtn"
+                    class="bg-[#7041D3] rounded-full py-3 px-12 font-pop font-bold text-[24px] text-white duration-300 hover:bg-[#329da4]">Let’s Play</button>
+            </div>
+
+            <div class="pt-7 flex justify-center">
+                <button id="scrnTwoError"
+                    class="bg-[#CC3030] rounded-2xl py-3 px-30 font-pop font-bold text-[24px] text-white hidden">Give a
+                    number first</button>
+            </div>
+        </div>
+    </div>
+    <!-- Screen Two End -->
+
+    <!-- Screen Three Start -->
+    <div class="max-w-330 mx-auto">
+        <div id="scrnThree"
+            class="bg-white w-200 p-20 rounded-tr-[100px] rounded-bl-[100px] rounded-tl-2xl rounded-br-2xl border border-[#D9D9D9] mx-auto mt-25 hidden">
+
+            <h1 id="scrnThreeHead" class="text-center font-pop font-bold text-[32px] text-black leading-18">Player - 2 Name :
+            </h1>
+
+            <div class="pt-5">
+                <input type="text" placeholder="What is your name?" id="scrnThreeInput"
+                    class="outline-none border border-[#D9D9D9] py-6 px-10 rounded-full w-full placeholder:font-pop placeholder:font-bold placeholder:text-[#cecece] placeholder:text-[18px] font-pop font-bold text-black text-[18px]">
+            </div>
+
+            <div class="pt-10 flex justify-center">
+                <button id="scrnThreeBtn"
                     class="bg-[#7041D3] rounded-full py-3 px-12 font-pop font-bold text-[24px] text-white duration-300 hover:bg-[#329da4]">Start
                     Game</button>
             </div>
 
             <div class="pt-7 flex justify-center">
-                <button id="scrnTwoError" class="bg-[#CC3030] rounded-2xl py-3 px-30 font-pop font-bold text-[24px] text-white hidden">Give a number first</button>
+                <button id="scrnThreeError"
+                    class="bg-[#CC3030] rounded-2xl py-3 px-30 font-pop font-bold text-[24px] text-white hidden">Name is Missing</button>
             </div>
         </div>
     </div>
-    <!-- Screen Two End -->
+    <!-- Screen Three End -->
+
+    <!-- Screen Four Start -->
+    <div class="max-w-330 mx-auto">
+        <div id="scrnFour"
+            class="bg-white w-200 p-20 rounded-tr-[100px] rounded-bl-[100px] rounded-tl-2xl rounded-br-2xl border border-[#D9D9D9] mx-auto mt-25 hidden">
+
+            <h1 id="scrnFourHead" class="text-center font-pop font-bold text-[32px] text-black leading-18">Player - 2 :
+            </h1>
+
+            <div class="pt-5">
+                <input type="text" placeholder="Guess a number" id="scrnFourInput"
+                    class="outline-none border border-[#D9D9D9] py-6 px-10 rounded-full w-full placeholder:font-pop placeholder:font-bold placeholder:text-[#cecece] placeholder:text-[18px] font-pop font-bold text-black text-[18px]">
+            </div>
+
+            <div class="pt-10 flex justify-center">
+                <button id="scrnFourBtn"
+                    class="bg-[#7041D3] rounded-full py-3 px-12 font-pop font-bold text-[24px] text-white duration-300 hover:bg-[#329da4]">Guess</button>
+            </div>
+
+            <div class="pt-7 flex justify-center">
+                <button id="scrnFourError"
+                    class="bg-[#CC3030] rounded-2xl py-3 px-30 font-pop font-bold text-[24px] text-white hidden">Guess a
+                    number first</button>
+            </div>
+        </div>
+    </div>
+    <!-- Screen Four End -->
+
+    <!-- Screen Five Start -->
+    <div class="max-w-330 mx-auto">
+        <div id="scrnFive"
+            class="bg-white w-200 p-20 rounded-tr-[100px] rounded-bl-[100px] rounded-tl-2xl rounded-br-2xl border border-[#D9D9D9] mx-auto mt-25 hidden">
+
+            <h1 id="scrnFiveHead" class="text-center font-pop font-bold text-[32px] text-black leading-18">Player - # Won!
+            </h1>
+        </div>
+    </div>
+    <!-- Screen Five End -->
 
     <script src="js/script.js"></script>
 </body>

@@ -1,12 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Number Guessing Game</title>
+
+    <!-- Google Fonts Start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- Google Fonts End -->
+
     <link rel="stylesheet" href="src/output.css">
 </head>
-<body>
-    
+
+<body class="bg-[#f5f5f5] min-h-screen">
+
+    <!-- Screen One Start -->
+    <div class="max-w-330 mx-auto">
+        <div id="scrnOne"
+            class="bg-white w-200 p-20 rounded-tr-[100px] rounded-bl-[100px] rounded-tl-2xl rounded-br-2xl border border-[#D9D9D9] mx-auto mt-25">
+
+            <h1 class="text-center font-pop font-bold text-[32px] text-black leading-18">Wanna Play Game?</h1>
+
+            <div class="pt-5">
+                <input type="text" placeholder="What is your name?" id="scrnOneInput"
+                    class="outline-none border border-[#D9D9D9] py-6 px-10 rounded-full w-full placeholder:font-pop placeholder:font-bold placeholder:text-[#cecece] placeholder:text-[18px] font-pop font-bold text-black text-[18px]">
+            </div>
+
+            <div class="pt-10 flex justify-center">
+                <button id="scrnOneBtn"
+                    class="bg-[#7041D3] rounded-full py-3 px-12 font-pop font-bold text-[24px] text-white duration-300 hover:bg-[#329da4]">Start
+                    Game</button>
+            </div>
+
+            <div class="pt-7 flex justify-center">
+                <button id="scrnOneError"
+                    class="bg-[#CC3030] rounded-2xl py-3 px-30 font-pop font-bold text-[24px] text-white hidden">Name is
+                    Missing</button>
+            </div>
+        </div>
+    </div>
+    <!-- Screen One End -->
+
+    <!-- Screen Two Start -->
+    <div class="max-w-330 mx-auto">
+        <div id="scrnTwo"
+            class="bg-white w-200 p-20 rounded-tr-[100px] rounded-bl-[100px] rounded-tl-2xl rounded-br-2xl border border-[#D9D9D9] mx-auto mt-25 hidden">
+
+            <h1 id="scrnTwoHead" class="text-center font-pop font-bold text-[32px] text-black leading-18">Player - 1 :</h1>
+
+            <div class="pt-5">
+                <input type="text" placeholder="What is your name?" id="scrnTwoInput"
+                    class="outline-none border border-[#D9D9D9] py-6 px-10 rounded-full w-full placeholder:font-pop placeholder:font-bold placeholder:text-[#cecece] placeholder:text-[18px] font-pop font-bold text-black text-[18px]">
+            </div>
+
+            <div class="pt-10 flex justify-center">
+                <button id="scrnTwoBtn"
+                    class="bg-[#7041D3] rounded-full py-3 px-12 font-pop font-bold text-[24px] text-white duration-300 hover:bg-[#329da4]">Start
+                    Game</button>
+            </div>
+
+            <div class="pt-7 flex justify-center">
+                <button id="scrnTwoError" class="bg-[#CC3030] rounded-2xl py-3 px-30 font-pop font-bold text-[24px] text-white hidden">Give a number first</button>
+            </div>
+        </div>
+    </div>
+    <!-- Screen Two End -->
+
+    <script src="js/script.js"></script>
 </body>
+
 </html>
